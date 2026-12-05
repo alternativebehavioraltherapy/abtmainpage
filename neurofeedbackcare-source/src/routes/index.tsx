@@ -74,6 +74,14 @@ const homeCredentials = [
     alt: "Board Certified in Neurofeedback — Biofeedback Certification International Alliance seal",
   },
   {
+    name: "Standards of Care in Neurofeedback",
+    detail:
+      "Joshua Moore signed the Standards of Care for Neurofeedback working draft, and Alternative Behavioral Therapy is listed in its directory. The seal marks that voluntary practice standard — consent, competence, and honest claims — and is not a license or a certification.",
+    href: "https://www.neurofeedbacksoc.com",
+    img: "/credentials/neurofeedback-soc-seal.png",
+    alt: "Standards of Care in Neurofeedback seal",
+  },
+  {
     name: "Amen Clinics Brain Health Coach",
     detail:
       "Certified in the Amen Clinics Brain Health Coach program. That training adds a practical brain-health framework — habits, mood, focus, and everyday function — alongside our clinical work.",
@@ -326,7 +334,7 @@ function HomePage() {
               recognize at a glance.
             </p>
           </div>
-          <ul className="mt-8 grid gap-5 md:grid-cols-3">
+          <ul className="mt-8 grid gap-5 sm:grid-cols-2">
             {homeCredentials.map((item) => (
               <li key={item.name} className="min-w-0">
                 <a

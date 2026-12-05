@@ -61,6 +61,16 @@ const credentials = [
     alt: "Board Certified in Neurofeedback — Biofeedback Certification International Alliance seal",
   },
   {
+    name: "Standards of Care",
+    description:
+      "Joshua Moore signed the Standards of Care for Neurofeedback working draft, and the clinic is listed in its directory. A voluntary practice standard for consent, competence, and honest claims — not a license or a certification.",
+    href: "https://www.neurofeedbacksoc.com",
+    img: "/credentials/neurofeedback-soc-seal.png",
+    imgClass: "h-full w-full object-contain",
+    boxClass: "h-44 w-44 sm:h-48 sm:w-48",
+    alt: "Standards of Care in Neurofeedback seal",
+  },
+  {
     name: "BEE Medic",
     description:
       "Authorized Training Partner — recognized by a major neurofeedback equipment and education provider.",
@@ -108,7 +118,7 @@ function ResourcesPage() {
 
       <section className="section-pad">
         <div className="container-abt">
-          <div className="mb-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mb-12 grid gap-5 sm:grid-cols-2">
             {credentials.map((c) => (
               <a
                 key={c.name}
