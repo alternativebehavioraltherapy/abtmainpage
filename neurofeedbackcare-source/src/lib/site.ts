@@ -25,11 +25,11 @@ export const site = {
     full: "3000 SE 164th Ave Suite 108, Vancouver, WA 98683",
   },
   rates: {
-    range: "$65–$195",
+    range: "$115–$195",
     joshua: "$195",
     michelle: "$175",
-    technician: "$65",
-    note: "Rates depend on the provider. Joshua Moore is $195. Michelle Moore is $175. Technicians in training and interns are $65.",
+    technician: "$115",
+    note: "Rates depend on the provider. Joshua Moore is $195. Michelle Moore is $175. Technicians in training and interns are $115.",
   },
   qeeg: {
     initial: "$800",

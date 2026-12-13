@@ -60,7 +60,7 @@ const trustPoints = [
     icon: GraduationCap,
     title: "Teaching clinic",
     detail:
-      "Supervised technicians in training and interns — sessions $65",
+      "Supervised technicians in training and interns — sessions $115",
   },
 ];
 

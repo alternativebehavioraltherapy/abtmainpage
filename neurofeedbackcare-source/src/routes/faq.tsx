@@ -53,7 +53,7 @@ const faqGroups = [
     items: [
       {
         q: "Is this a teaching clinic?",
-        a: "Yes. We regularly include student interns and technicians in training, supervised by administrative therapists. Those sessions are $65. Availability varies — ask the Front Desk.",
+        a: "Yes. We regularly include student interns and technicians in training, supervised by administrative therapists. Those sessions are $115. Availability varies — ask the Front Desk.",
       },
       {
         q: "Can neurofeedback help with ADHD, PTSD, anxiety, or depression?",
