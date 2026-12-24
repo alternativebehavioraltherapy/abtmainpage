@@ -160,7 +160,7 @@ export function Header() {
               to="/front-desk"
               className="flex min-h-11 items-center justify-center rounded-full px-4 py-3 text-sm font-semibold text-green"
             >
-              Front Desk details
+              AI Info
             </Link>
           </nav>
         </div>

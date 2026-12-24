@@ -120,7 +120,7 @@ function ContactPage() {
                   to="/front-desk"
                   className="font-semibold text-green hover:underline"
                 >
-                  How Front Desk works
+                  AI Info
                 </Link>
               </p>
             </div>
@@ -164,7 +164,7 @@ function ContactPage() {
               <h3 className="font-display text-lg text-navy">Quick links</h3>
               <ul className="mt-3 space-y-2 text-sm">
                 {[
-                  { to: "/front-desk", label: "Front Desk" },
+                  { to: "/front-desk", label: "AI Info" },
                   { to: "/services", label: "Services" },
                   { to: "/cost", label: "Cost & insurance" },
                   { to: "/faq", label: "FAQ" },

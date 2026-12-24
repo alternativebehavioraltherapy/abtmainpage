@@ -64,7 +64,7 @@ export function CtaBand({
             to="/front-desk"
             className="text-sm font-semibold text-green-bright underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-bright"
           >
-            Learn how Front Desk works
+            AI scheduling info
           </Link>
         </p>
       </div>

@@ -23,7 +23,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Neurofeedback, QEEG brain mapping, and counseling at Alternative Behavioral Therapy in Vancouver, WA. Call or text (360) 553-1350 — AI-assisted Front Desk. No online booking.",
+          "Neurofeedback, QEEG brain mapping, and counseling at Alternative Behavioral Therapy in Vancouver, WA. AI scheduling at (360) 800-4066. Staff line (360) 553-1350.",
       },
       { name: "theme-color", content: "#0a2c4e" },
       { name: "author", content: "Alternative Behavioral Therapy, INC." },

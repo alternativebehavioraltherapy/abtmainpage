@@ -134,7 +134,7 @@ function ServicesPage() {
           </Button>
           <Button asChild variant="outline" size="lg">
             <Link to="/front-desk">
-              Front Desk
+              AI Info
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </Button>
@@ -361,11 +361,12 @@ function ServicesPage() {
           </div>
           <div className="rounded-2xl border border-border bg-surface p-6 shadow-card md:p-8">
             <h3 className="font-display text-xl text-navy">
-              Reach the Front Desk
+              AI scheduling
             </h3>
             <p className="mt-2 text-sm text-muted">
-              Live receptionist most business hours. AI assists after hours or
-              when staff cannot answer — fully integrated with our EHR.
+              Call or text {site.phone} to list, book, cancel, or reschedule
+              on the live calendar. Use the staff line for QEEG, HBOT, and
+              questions the AI cannot resolve.
             </p>
             <div className="mt-6 flex flex-col gap-3">
               <Button asChild variant="phone" size="lg" className="w-full">
@@ -381,7 +382,7 @@ function ServicesPage() {
                 </a>
               </Button>
               <Button asChild variant="soft" size="lg" className="w-full">
-                <Link to="/front-desk">Learn how Front Desk works</Link>
+                <Link to="/front-desk">AI Info</Link>
               </Button>
             </div>
           </div>

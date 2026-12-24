@@ -66,7 +66,7 @@ export const navItems = [
   { to: "/", label: "Home" },
   { to: "/services", label: "Services" },
   { to: "/about-neurofeedback", label: "Learn" },
-  { to: "/front-desk", label: "Front Desk" },
+  { to: "/front-desk", label: "AI Info" },
   { to: "/the-team", label: "Team" },
   { to: "/cost", label: "Cost" },
   { to: "/faq", label: "FAQ" },

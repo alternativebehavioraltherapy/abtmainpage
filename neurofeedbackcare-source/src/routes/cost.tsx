@@ -226,7 +226,7 @@ function CostPage() {
             <div className="rounded-2xl border border-border bg-surface p-5 shadow-sm">
               <FileText className="h-6 w-6 text-green" aria-hidden />
               <h3 className="mt-3 font-display text-lg text-navy">
-                Ask Front Desk
+                Ask about rates
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">
                 Current fees and trainee availability change. Call or text for

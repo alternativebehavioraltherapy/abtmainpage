@@ -53,7 +53,7 @@ const faqGroups = [
     items: [
       {
         q: "Is this a teaching clinic?",
-        a: "Yes. We regularly include student interns and technicians in training, supervised by administrative therapists. Those sessions are $115. Availability varies — ask the Front Desk.",
+        a: "Yes. We regularly include student interns and technicians in training, supervised by administrative therapists. Those sessions are $115. Availability varies — call the AI line or the staff line.",
       },
       {
         q: "Can neurofeedback help with ADHD, PTSD, anxiety, or depression?",
@@ -105,7 +105,7 @@ function FaqPage() {
           </Button>
           <Button asChild variant="outline" size="lg">
             <Link to="/front-desk">
-              Front Desk
+              AI Info
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </Button>

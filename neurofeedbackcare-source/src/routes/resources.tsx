@@ -206,7 +206,7 @@ function ResourcesPage() {
             <p>
               This page intentionally omits staff training materials and the
               DID article PDF formerly offered for download. If you need a
-              clinician-to-clinician resource, call or text the Front Desk and
+              clinician-to-clinician resource, call or text the office and
               we will point you in the right direction.
             </p>
           </div>

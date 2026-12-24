@@ -245,7 +245,7 @@ function HomePage() {
                 to="/front-desk"
                 className="inline-flex items-center gap-1.5 text-green hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green"
               >
-                How Front Desk works
+                How AI scheduling works
                 <ArrowRight className="h-4 w-4" aria-hidden />
               </Link>
               <Link
@@ -388,7 +388,7 @@ function HomePage() {
             <p>
               Our focus is to help individuals heal, strengthen, and gain
               personal insight through neurofeedback and counseling. We believe
-              in the pursuit of holistic healing — growing from struggles,
+              in the pursuit of holistic healing — growing fromruggles,
               healing from pain, and moving forward to where you want to be.
             </p>
             <p>
@@ -452,7 +452,7 @@ function HomePage() {
               We regularly train student interns, associate therapists, and
               technicians under clinical supervision. Technicians in training and
               intern sessions are {site.rates.technician}. Availability varies
-              — ask the Front Desk.
+              — ask about availability on the AI line or staff line.
             </p>
           </div>
           <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
@@ -581,12 +581,12 @@ function HomePage() {
       <section className="section-pad" aria-labelledby="next-heading">
         <div className="container-abt">
           <h2 id="next-heading" className="sr-only">
-            Front Desk and contact
+            AI scheduling and contact
           </h2>
           <div className="grid gap-6 lg:grid-cols-2">
             <div className="rounded-2xl border border-border bg-surface p-7 shadow-card md:p-8">
               <p className="text-sm font-semibold uppercase tracking-wider text-green">
-                Front Desk
+                AI scheduling
               </p>
               <h3 className="mt-2 font-display text-2xl text-navy md:text-3xl">
                 AI Agent first
@@ -623,7 +623,7 @@ function HomePage() {
                   </a>
                 </Button>
                 <Button asChild variant="primary" size="lg">
-                  <Link to="/front-desk">Front Desk</Link>
+                  <Link to="/front-desk">AI Info</Link>
                 </Button>
                 <Button asChild variant="outline" size="lg">
                   <a href={site.phoneTel}>
@@ -704,7 +704,4 @@ function HomePage() {
         </div>
       </section>
 
-      <CtaBand />
-    </>
-  );
-}
+   

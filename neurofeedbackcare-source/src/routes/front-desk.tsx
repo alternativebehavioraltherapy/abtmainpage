@@ -27,9 +27,9 @@ function FrontDeskPage() {
   return (
     <>
       <PageHero
-        eyebrow="Front Desk"
-        title="Scheduling has changed"
-        description="Most appointments now go through our energy-efficient AI Scheduling Agent — faster, 24/7, and connected to our calendar. The personal staff line remains for special situations."
+        eyebrow="AI Info"
+        title="How AI scheduling works"
+        description="An AI receptionist answers routine scheduling any time — listing, booking, canceling, and rescheduling on our live calendar. Staff remain available for QEEG, HBOT, and anything the AI cannot resolve."
       >
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <Button asChild variant="secondary" size="xl" className="shadow-md">
@@ -74,8 +74,10 @@ function FrontDeskPage() {
             Two lines — use the right one
           </h2>
           <p className="mt-3 max-w-2xl text-muted">
-            Start with the AI Scheduling Agent whenever you can. It is built
-            for routine scheduling and saves time for both families and staff.
+            The AI answers routine scheduling around the clock and writes the
+            appointment onto the live calendar. Use it to list openings, book,
+            cancel, or reschedule. It does not replace staff for QEEG, HBOT,
+            billing, or clinical questions.
           </p>
 
           <div className="mt-8 grid gap-6 lg:grid-cols-2">
@@ -176,7 +178,7 @@ function FrontDeskPage() {
       <section className="border-t border-border bg-surface section-pad">
         <div className="container-abt">
           <h2 className="font-display text-2xl text-navy md:text-3xl">
-            How Front Desk works
+            How AI scheduling works
           </h2>
           <ol className="mt-8 grid gap-5 md:grid-cols-3">
             {[
@@ -305,7 +307,7 @@ function FrontDeskPage() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-green-bright hover:underline"
                 >
-                  app.frontdesk.care
+                  Online scheduling
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                 </a>
               </div>
@@ -376,6 +378,9 @@ function FrontDeskPage() {
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted">
               {site.frontDesk.body}
+            </p>
+            <p className="mt-3 max-w-2xl text-xs text-muted">
+              Scheduling software by Klase.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <Button asChild variant="phone" size="lg">

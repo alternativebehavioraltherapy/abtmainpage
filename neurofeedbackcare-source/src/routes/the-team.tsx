@@ -71,7 +71,7 @@ function TeamPage() {
           </Button>
           <Button asChild variant="outline" size="lg">
             <Link to="/front-desk">
-              Ask Front Desk about availability
+              AI Info
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </Button>
@@ -198,7 +198,7 @@ function TeamPage() {
 
       <CtaBand
         title="Looking for the right clinician?"
-        description="Call the AI Scheduling Agent at (360) 800-4066. Front Desk can explain availability, waitlists, and whether a technician or intern option is open right now."
+        description="Call the AI Scheduling Agent at (360) 800-4066. It can explain availability, waitlists, and whether a technician or intern option is open right now."
       />
     </>
   );

@@ -67,7 +67,7 @@ function AffiliatesPage() {
       <PageHero
         eyebrow="Affiliates"
         title="Trusted partners in care"
-        description="We collaborate with complementary providers across the region. Interested in becoming an affiliate? Call or text our Front Desk."
+        description="We collaborate with complementary providers across the region. Interested in becoming an affiliate? Call or text the office."
       >
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button asChild variant="phone" size="lg">

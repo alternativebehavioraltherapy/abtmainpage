@@ -114,7 +114,7 @@ export function Footer() {
 
           <div>
             <h2 className="text-sm font-semibold uppercase tracking-wider text-green-bright">
-              Front Desk
+              AI scheduling
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-white/80">
               Start with the AI Scheduling Agent for faster booking. Staff line
@@ -141,7 +141,7 @@ export function Footer() {
                 to="/front-desk"
                 className="inline-flex min-h-10 items-center justify-center rounded-full border border-white/30 px-5 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-bright"
               >
-                How Front Desk works
+                AI Info
               </Link>
             </div>
           </div>
