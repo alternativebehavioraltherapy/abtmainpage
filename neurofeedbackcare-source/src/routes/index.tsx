@@ -388,7 +388,7 @@ function HomePage() {
             <p>
               Our focus is to help individuals heal, strengthen, and gain
               personal insight through neurofeedback and counseling. We believe
-              in the pursuit of holistic healing — growing fromruggles,
+              in the pursuit of holistic healing — growing from struggles,
               healing from pain, and moving forward to where you want to be.
             </p>
             <p>
@@ -704,4 +704,7 @@ function HomePage() {
         </div>
       </section>
 
-   
+      <CtaBand />
+    </>
+  );
+}
